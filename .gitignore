@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+*.ipynb
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Settings (local machine paths)
+settings.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# FFmpeg binaries (not committed)
+ffmpeg/
+
+# Temp files produced during processing
+*_converted.mp4
+
+# Test cache
+.pytest_cache/

@@ -1,0 +1,1 @@
+pyinstaller looper.py --onefile --windowed --noconsole
